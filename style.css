@@ -135,3 +135,8 @@ footer>span,footer>a:last-child{letter-spacing:.17em}
   .hero h1{letter-spacing:-.04em}
   .hero-copy{max-width:92%}
 }
+
+
+/* Subtle editorial captions for the latest gallery portraits */
+.gallery-note{margin:8px 0 0;padding-left:10px;border-left:1px solid var(--gold);font-family:"Playfair Display",serif;font-size:13px;font-style:italic;line-height:1.5;letter-spacing:.015em;color:var(--muted)}
+@media(max-width:760px){.gallery-note{font-size:11px;margin-top:7px;padding-left:8px}}
