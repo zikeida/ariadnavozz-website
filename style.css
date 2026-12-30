@@ -504,3 +504,35 @@ footer .wordmark{font-size:19px}
 @media(prefers-reduced-motion:reduce){
   .hero-image img{animation:none;transform:none}
 }
+
+
+/* HERO PANEL — keep the full headline and CTA comfortably inside the frame */
+@media(min-width:761px){
+  .hero-copy{
+    top:11%;
+    left:8%;
+    width:min(650px,48vw);
+    max-width:650px;
+    padding:34px 42px 36px;
+  }
+  .hero h1{
+    font-size:clamp(58px,6.1vw,98px);
+    line-height:.90;
+    margin:23px 0 18px;
+    letter-spacing:-.05em;
+  }
+  .hero-sub{font-size:12px;line-height:1.7}
+  .circle-link{
+    width:88px;
+    height:88px;
+    margin-top:22px;
+    gap:5px;
+    font-size:7px;
+  }
+  .circle-link b{font-size:15px}
+}
+@media(min-width:761px) and (max-height:760px){
+  .hero-copy{top:7%;padding:26px 36px 28px}
+  .hero h1{font-size:clamp(54px,5.5vw,82px);margin:17px 0 14px}
+  .circle-link{width:76px;height:76px;margin-top:16px}
+}
